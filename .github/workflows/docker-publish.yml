@@ -22,7 +22,7 @@ jobs:
         id: meta
         uses: docker/metadata-action@v5
         with:
-          images: YOUR_DOCKERHUB_USERNAME/nodejs-app
+          images: bilalkhanapureprogrammer/nodejs-app
 
       - name: Build and push Docker image
         uses: docker/build-push-action@v5
